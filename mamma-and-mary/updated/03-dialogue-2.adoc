@@ -7,7 +7,7 @@ ____
 
 [.discourse-part]
 _Mamma:_ When you were wishing, last night,
-that you were old enough to sit up after supper, Mary, I did not say anything in reply,
+that you were old enough to stay up after supper, Mary, I did not say anything in reply,
 because it was too late to enter into conversation then;
 but now I would like to hear if that is the only thing for which you wish to be older.
 
@@ -53,7 +53,7 @@ But I do not recollect your wishing to be older in
 order that you might be _wiser_ than you are at present.
 I think it was, that you might dress like me, and direct the servants; and, in short,
 that you might be more _important_ than you are now.
-You do not like being looked over as a child.
+You do not like being passed over as a child.
 
 [.discourse-part]
 _Mary:_ I do not think I want to be important, mamma;
@@ -210,7 +210,7 @@ or being smart, or anything of that kind.
 
 [.discourse-part]
 _Mamma:_ So I think it is.
-Indeed it seems to me such a poor a thing, Mary,
+Indeed it seems to me such a poor thing, Mary,
 that I wonder how you can be angry to hear any little girl praised for her beauty!
 
 [.discourse-part]

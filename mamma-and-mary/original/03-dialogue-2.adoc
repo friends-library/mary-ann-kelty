@@ -114,7 +114,9 @@ _Mary:_ Oh, yes, mamma, indeed I should.
 
 [.discourse-part]
 _Mamma:_ Then, my dear, you see what a shameful thing it is to be anxious for notice?
-Mary.
+
+[.discourse-part]
+_Mary:_
 But, mamma, am I anxious for notice?
 
 [.discourse-part]
@@ -236,7 +238,7 @@ fancy yourself to be a person of importance,
 and like to think you are ordering the dinner, and directing the servants, and so on.
 
 [.discourse-part]
-_Mary:_ But, mamma, why is that wrong?`"
+_Mary:_ But, mamma, why is that wrong?
 
 [.discourse-part]
 _Mamma:_ We will talk more upon that subject tomorrow.

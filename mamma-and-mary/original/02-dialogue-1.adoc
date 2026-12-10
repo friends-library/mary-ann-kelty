@@ -40,7 +40,7 @@ Are these feelings like pretty flowers, or are they like ugly weeds?
 _Mary:_ They are like very ugly weeds, mamma.
 
 [.discourse-part]
-_Mamma:_ Do you see how ugly they are whilst they are pricking and singing you?
+_Mamma:_ Do you see how ugly they are whilst they are pricking and stinging you?
 
 [.discourse-part]
 _Mary:_ No, mamma; for if I did, I should soon pull them up, because they are so ugly.
@@ -73,7 +73,9 @@ but still you can as easily distinguish right from wrong in your heart,
 as light from darkness in this room.
 You see that you are doing wrong, do you not, when you are impatient, and peevish,
 and envious?
-Mary.
+
+[.discourse-part]
+_Mary:_
 Yes, mamma.
 
 [.discourse-part]
