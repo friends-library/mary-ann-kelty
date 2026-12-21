@@ -196,7 +196,7 @@ _Miss Robson._--What do you think about that, Gertrude?
 
 [.discourse-part]
 _Gertrude._--I don`'t think we can lack patience when things are pleasant and agreeable.
-Suppose Charlotte, that the silk had gone on as pleasantly as when you said, '`Oh,
+Suppose, Charlotte, that the silk had gone on as pleasantly as when you said, '`Oh,
 this is so nice!`' I don`'t see what occasion we
 should then have had to be impatient about it.
 
@@ -267,7 +267,7 @@ _Charlotte._--What way does it show itself?
 _Miss Robson._--It feels as if it would rather die than appear to others to be troubled.
 Hence, as you said just now,
 it tries to _look_ contented and happy when it is ready to cry;
-and it remains still and quiet when it feels a wish to break everything to pieces.`"
+and it remains still and quiet when it feels a wish to break everything to pieces.
 
 [.discourse-part]
 _Charlotte._--I`'m afraid I was feeling some of this false patience, then;
@@ -299,7 +299,7 @@ TO PATIENCE.
 
 Meek and submissive Patience! born in woe,
 Yet smiling through your tears; how soft and low,
-And tranquil is your presence!Modest Grace!
+And tranquil is your presence! Modest Grace!
 How humble are the scenes where your pale face
 Unveils its pensive beauty! Deep the cup
 Of bitterness thou calmly drinkest up!
