@@ -398,7 +398,7 @@ had accompanied even their efforts at learning.
 "`Perhaps not,`" replied Miss Robson; "`but I am not Miss Singleton.`"
 
 The governess then read, and presented to each of the little girls a little card,
-upon which was written the lessons for every day,
+upon which were written the lessons for every day,
 and the hours at which these were to be learned and repeated.
 This being done, the business of the morning proceeded.
 
@@ -497,7 +497,7 @@ ____
 The tear down childhood`'s cheek that flows,
 Is like the dewdrop on the rose;
 When next the summer breeze comes by,
-And waves the bush,--the flower is dry.`"^
+And waves the bush,--the flower is dry.^
 footnote:[Walter Scott.]
 ____
 
